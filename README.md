@@ -1,5 +1,6 @@
 #  AutoSales Analytics
 https://autosales-analytics-7aq6qbzjvcsoyxtvzn2ojj.streamlit.app/
+
 Aplicação web interativa em Python para análise empresarial de vendas de automóveis, desenvolvida com **Pandas**, **Streamlit**, **Plotly** e **OpenPyXL**.
 
 ##  Funcionalidades
