@@ -1,8 +1,8 @@
-# 🚗 AutoSales Analytics
+#  AutoSales Analytics
 
 Aplicação web interativa em Python para análise empresarial de vendas de automóveis, desenvolvida com **Pandas**, **Streamlit**, **Plotly** e **OpenPyXL**.
 
-## ✨ Funcionalidades
+##  Funcionalidades
 
 - **Carregamento flexível** de ficheiros Excel (`.xlsx`) e CSV (`.csv`, detetando `,` ou `;`).
 - **Identificação automática de colunas** em português e inglês (normalização de nomes, dicionário de sinónimos, análise de valores, nível de confiança e deteção de ambiguidades) com confirmação/correção manual.
@@ -13,7 +13,7 @@ Aplicação web interativa em Python para análise empresarial de vendas de auto
 - **Filtros dinâmicos** na barra lateral (Marca, Modelo dependente, Combustível, Ano, Período, Preço e Quilometragem).
 - **Exportação para Excel** (`.xlsx`) em memória, com múltiplas folhas organizadas.
 
-## 🛠️ Estrutura do Projeto
+##  Estrutura do Projeto
 
 - `app.py` — interface principal Streamlit e pipeline de dados
 - `column_detector.py` — deteção automática de variáveis PT/EN
@@ -25,7 +25,7 @@ Aplicação web interativa em Python para análise empresarial de vendas de auto
 - `gerar_exemplo.py` — gerador de ficheiro Excel fictício de teste
 - `test_autosales.py` — testes automáticos e validação matemática
 
-## ▶️ Executar localmente
+##  Executar localmente
 
 ```powershell
 python -m venv .venv
@@ -41,7 +41,7 @@ Para correr os testes automáticos:
 python test_autosales.py
 ```
 
-## 🔒 Privacidade e Segurança
+##  Privacidade e Segurança
 
 - Aceita apenas `.xlsx` e `.csv` (não aceita macros `.xlsm`).
 - Os ficheiros são processados em memória e não ficam guardados.
